@@ -34,3 +34,8 @@ I compared decision trees, random forests, and XGBoost for car fuel-efficiency r
 
 https://www.kaggle.com/code/spdk4011/homework-6-of-mlzoomcamp26
 
+### Homework 8
+
+I trained an image classifier with a fixed PyTorch pipeline, recorded baseline metrics, and measured the effect of data augmentationon a deterministic evaluation set.
+
+https://www.kaggle.com/code/spdk4011/homework-8-of-mlzoomcamp26
