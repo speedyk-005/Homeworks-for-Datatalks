@@ -39,3 +39,10 @@ https://www.kaggle.com/code/spdk4011/homework-6-of-mlzoomcamp26
 I trained an image classifier with a fixed PyTorch pipeline, recorded baseline metrics, and measured the effect of data augmentationon a deterministic evaluation set.
 
 https://www.kaggle.com/code/spdk4011/homework-8-of-mlzoomcamp26
+
+### Homework 9
+
+I ran a checksummed ONNX image model locally, reproduced its preprocessing, wrapped it in an AWS Lambda-compatible handler, and invoked the Lambda container without needing a cloud account.
+
+https://www.kaggle.com/code/spdk4011/homework-9-of-mlzoomcamp26
+
