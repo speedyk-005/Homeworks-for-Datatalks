@@ -46,3 +46,8 @@ I ran a checksummed ONNX image model locally, reproduced its preprocessing, wrap
 
 https://www.kaggle.com/code/spdk4011/homework-9-of-mlzoomcamp26
 
+### Homework 10
+
+I deployed a lead-scoring API to Kubernetes with kind, loaded a local image, exposed the service with port-forwarding, and configured an HPA with explicit replica bounds.
+
+> Since Kaggle wont allow running docker directly, I used https://shell.cloud.google.com/
